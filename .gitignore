@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.idea/
+*.pt
+data/processed/
+models/
+logs/
+*.egg-info/
+venv/
+.venv/
+.env
